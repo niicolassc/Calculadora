@@ -1,0 +1,54 @@
+public class SomaApp {
+
+
+    private javax.swing.JFrame frame;
+    private javax.swing.JTextField campo1;
+    private javax.swing.JTextField campo2;
+    private javax.swing.JButton botaoSomar;
+    private javax.swing.JButton botaoSubtrair;
+    private javax.swing.JButton botaoMultiplicar;
+    private javax.swing.JButton botaoDividir;
+    private javax.swing.JLabel resultado;
+    private javax.swing.JPanel panel;
+
+    
+    public static void main(String[] args) {
+        
+        frame = new javax.swing.JFrame("Calculadora Simples");
+        campo1 = new javax.swing.JTextField(5);
+        campo2 = new javax.swing.JTextField(5);
+
+        botaoSomar = new javax.swing.JButton("Somar");
+        botaoSubtrair = new javax.swing.JButton("Subtrair");
+        botaoMultiplicar = new javax.swing.JButton("Multiplicar");
+        botaoDividir = new javax.swing.JButton("Dividir");
+
+        resultado = new javax.swing.JLabel("Resultado:      ");
+        panel = new javax.swing.JPanel();
+
+        
+        botaoSomar.addActionListener;
+        botaoSubtrair.addActionListene;
+        botaoMultiplicar.addActionListener;
+        botaoDividir.addActionListener;
+
+    
+        panel.add(campo1);
+        panel.add(campo2);
+        panel.add(botaoSomar);
+        panel.add(botaoSubtrair);
+        panel.add(botaoMultiplicar);
+        panel.add(botaoDividir);
+        panel.add(resultado);
+
+        frame.add(panel);
+        frame.setDefaultCloseOperation(javax.swing.JFrame.EXIT_ON_CLOSE);
+        frame.pack();
+        frame.setVisible(true);
+    }
+
+    private void somar()
+    private void subtrair()
+    private void multiplicar()
+    private void dividir()
+}
